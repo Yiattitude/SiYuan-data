@@ -1,0 +1,10 @@
+# Track notebooks and their shared resources.
+/*
+!/.gitignore
+!/README.md
+!/[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]-[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]/
+!/assets/
+!/storage/
+/storage/*
+!/storage/av/
+!/storage/riff/
