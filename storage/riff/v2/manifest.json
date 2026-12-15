@@ -1,0 +1,1 @@
+{"capabilities":["immutable-events","immutable-snapshots","operation-batches","sqlite-projection","versioned-entities","writer-isolated-segments"],"encoding":"canonical-json","formatVersion":2,"minimumClient":"3.9.0"}

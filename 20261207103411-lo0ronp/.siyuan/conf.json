@@ -1,0 +1,16 @@
+{
+  "name": "电力交易能力",
+  "sort": 3,
+  "icon": "1f5c2-fe0f",
+  "closed": false,
+  "refCreateSaveBox": "",
+  "refCreateSavePath": "",
+  "docCreateSaveBox": "",
+  "docCreateSavePath": "",
+  "docCreateTemplatePath": "",
+  "dailyNoteSavePath": "/daily note/{{now | date \"2006/01\"}}/{{now | date \"2006-01-02\"}}",
+  "dailyNoteTemplatePath": "",
+  "sortMode": 15,
+  "encrypted": false,
+  "boxCrypt": null
+}
